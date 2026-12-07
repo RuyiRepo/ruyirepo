@@ -4,4 +4,4 @@
 | rolldown       | 1.3.3   | ['riscv64_glibc', 'riscv64_musl'] | [rolldown-1.3.3.tgz](https://registry.npmjs.org/rolldown/-/rolldown-1.3.3.tgz)                   | [riscv64-target.patch](https://raw.githubusercontent.com/RuyiRepo/npm-riscv64/main/packages/rolldown/1.3.3/upstream/riscv64-target.patch)           |
 | utf-8-validate | 6.0.6   | ['riscv64_glibc', 'riscv64_musl'] | [utf-8-validate-6.0.6.tgz](https://registry.npmjs.org/utf-8-validate/-/utf-8-validate-6.0.6.tgz) | [riscv64-prebuild.patch](https://raw.githubusercontent.com/RuyiRepo/npm-riscv64/main/packages/utf-8-validate/6.0.6/upstream/riscv64-prebuild.patch) |
 
-Last updated: 2026-12-06 19:29 (UTC+8) · source: RuyiRepo/npm-riscv64@main (7ae9835)
+Last updated: 2026-12-07 20:48 (UTC+8) · source: RuyiRepo/npm-riscv64@main (7ae9835)
